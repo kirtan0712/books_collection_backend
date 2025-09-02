@@ -62,7 +62,7 @@ REST_FRAMEWORK = {
 }
 
 SIMPLE_JWT = {
-    'ACCESS_TOKEN_LIFETIME': timedelta(minutes=20),   # short-lived access token
+    'ACCESS_TOKEN_LIFETIME': timedelta(minutes=2),   # short-lived access token
     'REFRESH_TOKEN_LIFETIME': timedelta(days=5),     # refresh token valid for 1 day
     'ROTATE_REFRESH_TOKENS': False,
     'BLACKLIST_AFTER_ROTATION': True,
